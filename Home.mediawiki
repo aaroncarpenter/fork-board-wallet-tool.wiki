@@ -26,4 +26,4 @@ For other flavors of Linux, use NPM and electron-packager to build it from the s
 =Shout Outs!=
 
 =Screenshots=
-[[/images/forkboardwallettool_light.png|Wallet Tool]]
+[[/images/forkboardwallettool_light_masked.png|Wallet Tool]]

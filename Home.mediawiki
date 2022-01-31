@@ -18,7 +18,7 @@ Due to ElectronJS's dependency on OpenGL, this app requires access to a GPU of s
 
 ==Windows Users== 
 Download the latest EXE release from the [https://github.com/aaroncarpenter/fork-board-wallet-tool/releases ForkBoard Wallet Tool] repo.  All required software packages are included in the EXE so just install and GO.  
-==MacOS Users [COMING SOON]== 
+==MacOS Users== 
 Download the latest DMG release from the [https://github.com/aaroncarpenter/fork-board-wallet-tool/releases ForkBoard Wallet Tool] repo.  All required software packages are included in the DMG so just install and GO.  
 ==Ubuntu Users==
 Download the latest DEB release from the [https://github.com/aaroncarpenter/fork-board-wallet-tool/releases ForkBoard Wallet Tool] repo.  All required software packages are included in the DEB so just install and GO.  When first try opening the app and it doesn't load, you may need to grant your user permissions to the /usr/lib/forkboardwallettool directory.

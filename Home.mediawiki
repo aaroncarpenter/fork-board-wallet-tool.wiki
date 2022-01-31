@@ -13,9 +13,6 @@ The decision was made primarily out of concern for user security.  Due to the na
 =How do I get it?=
 After installation, join us on [https://discord.gg/pW9nNDt8 Discord].
 
-==Important note for VM users==
-Due to ElectronJS's dependency on OpenGL, this app requires access to a GPU of some sort.  In your VM settings, if the "Enable 3D Graphics" isn't enabled, the app will install and start up, but it will just show a blank screen.
-
 ==Windows Users== 
 Download the latest EXE release from the [https://github.com/aaroncarpenter/fork-board-wallet-tool/releases ForkBoard Wallet Tool] repo.  All required software packages are included in the EXE so just install and GO.  
 ==MacOS Users== 

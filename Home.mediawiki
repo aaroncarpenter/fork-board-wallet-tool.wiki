@@ -1,6 +1,6 @@
 __TOC__
 
-=Welcome to ForkBoard Wallet Tool!=
+=Welcome to the ForkBoard Wallet Tool!=
 Are you already using ForkBoard?  This tool addresses one of the most time consuming steps associated with using ForkBoard, getting all of your wallet addresses into the tool.
 
 =What is it?=
